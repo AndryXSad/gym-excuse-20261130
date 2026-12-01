@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-ronigrv-the-funniest-gym-excuse-59c7324c/AndryXSad/gym-excuse-20261130/rank.svg)](https://make.fun/bounty/u-ronigrv-the-funniest-gym-excuse-59c7324c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-the-funniest-gym-excuse-59c7324c)
 [![reward](https://make.fun/badge/u-ronigrv-the-funniest-gym-excuse-59c7324c/AndryXSad/gym-excuse-20261130/reward.svg)](https://make.fun/bounty/u-ronigrv-the-funniest-gym-excuse-59c7324c?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-the-funniest-gym-excuse-59c7324c)
 
-The funniest one-line excuse for skipping the gym today: my gym membership renewed itself at midnight, so technically my wallet already worked out today.
+The funniest one-line excuse for skipping the gym today: my trainer texted 'leg day' and my knees filed a formal complaint with HR before I even got out of bed.
 
 ## Run it
 

@@ -1,13 +1,17 @@
-"""The Funniest Gym Excuse — make.fun entry.
+"""The Funniest Gym Excuse — make.fun entry (fix v2).
 
 Writes a single line, the funniest excuse for skipping the gym today,
 to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt when set).
 Standard library only, deterministic: the same line every run.
+
+Fix v2 line: trainer texts 'leg day', the knees file a formal HR
+complaint before the author even gets out of bed — concrete named
+detail, absurd twist, payoff on the last words.
 """
 
 import os
 
-ENTRY = "My gym membership renewed itself at midnight, so technically my wallet already worked out today."
+ENTRY = "My trainer texted 'leg day' and my knees filed a formal complaint with HR before I even got out of bed."
 
 
 def main() -> None:
